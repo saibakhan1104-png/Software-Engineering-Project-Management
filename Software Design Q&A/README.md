@@ -8,7 +8,6 @@ Worked solutions for the **3rd Year 1st Semester B.Sc. (Engg.) Final Examination
 | **Time / Marks** | 1 hour / 40 |
 | **Topics** | Design fundamentals, design metrics, architecture, GoF patterns, enterprise architecture and UI design |
 
-> **Note:** These solutions were prepared from the question paper alone. Where the course slides may use a specific formula or list (LCOM2, architectural styles), the assumption is stated in the answer. Check against your lecture notes before relying on it.
 
 ## Table of Contents
 
